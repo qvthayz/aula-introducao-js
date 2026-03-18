@@ -1,0 +1,12 @@
+body {
+    background: #cf7c7c;
+}
+
+h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    height: 8vh;
+}
+
+.perguntas {
+    text-align: center;
+}
